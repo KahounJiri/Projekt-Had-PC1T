@@ -1,0 +1,7 @@
+Gertruda 30
+Test2 20
+Alfons 20
+Ferdinand 20
+Test 10
+Pepa 10
+Frantisek 0
